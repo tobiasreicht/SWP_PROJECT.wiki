@@ -1,4 +1,4 @@
-# Film & Serien Social Tracker
+
 
 ## Projektidee für ein React-Team (3 Personen)
 
