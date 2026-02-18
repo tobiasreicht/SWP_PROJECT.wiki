@@ -1,5 +1,4 @@
 
-
 ## Projektidee für ein React-Team (3 Personen)
 
 ### 1. Grundidee
